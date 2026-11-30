@@ -1,0 +1,119 @@
+{
+  "s01_hero": {
+    "eye": [
+      -9,
+      17,
+      -3
+    ],
+    "target": [
+      30,
+      -2,
+      -35
+    ],
+    "label": "Hero"
+  },
+  "s02_chhath_evening": {
+    "eye": [
+      33.7,
+      1.2,
+      -13.26
+    ],
+    "target": [
+      25.594,
+      -0.3,
+      -30.544
+    ],
+    "label": "Chhath evening"
+  },
+  "s03_ghat_steps": {
+    "eye": [
+      36.536,
+      1.0,
+      -30.66
+    ],
+    "target": [
+      23.557,
+      -1.4,
+      -17.173
+    ],
+    "label": "Ghat steps"
+  },
+  "s04_amphitheatre": {
+    "eye": [
+      21.419,
+      2.75,
+      -35.705
+    ],
+    "target": [
+      27.6,
+      0.4,
+      -53.5
+    ],
+    "label": "Amphitheatre"
+  },
+  "s05_entrance": {
+    "eye": [
+      11.0,
+      1.65,
+      -67.0
+    ],
+    "target": [
+      4.0,
+      1.3,
+      -59.6
+    ],
+    "label": "Entrance"
+  },
+  "s06_play": {
+    "eye": [
+      39.0,
+      2.2,
+      -21.5
+    ],
+    "target": [
+      49.5,
+      -0.2,
+      -11.5
+    ],
+    "label": "Kids play"
+  },
+  "s07_yoga": {
+    "eye": [
+      16.8,
+      1.7,
+      -5.2
+    ],
+    "target": [
+      9.0,
+      0.4,
+      -12.2
+    ],
+    "label": "Yoga"
+  },
+  "s08_aerial": {
+    "eye": [
+      74,
+      24,
+      -74
+    ],
+    "target": [
+      26,
+      -3,
+      -24
+    ],
+    "label": "Aerial"
+  },
+  "plan": {
+    "eye": [
+      30,
+      80,
+      -30
+    ],
+    "target": [
+      30,
+      0,
+      -30
+    ],
+    "label": "Plan"
+  }
+}

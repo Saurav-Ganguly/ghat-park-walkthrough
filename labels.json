@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Chhath ghat",
+    "pos": [
+      26.85,
+      -0.75,
+      -26.3
+    ]
+  },
+  {
+    "name": "Puja deck",
+    "pos": [
+      26.85,
+      -0.6,
+      -15.25
+    ]
+  },
+  {
+    "name": "Amphitheatre",
+    "pos": [
+      26.85,
+      -1.05,
+      -45.25
+    ]
+  },
+  {
+    "name": "Stage",
+    "pos": [
+      26.85,
+      0.0,
+      -53.5
+    ]
+  },
+  {
+    "name": "Kids play",
+    "pos": [
+      49.35,
+      -0.6,
+      -12.767
+    ]
+  },
+  {
+    "name": "Open gym",
+    "pos": [
+      51.1,
+      -0.6,
+      -32.58
+    ]
+  },
+  {
+    "name": "Skating rink",
+    "pos": [
+      31.0,
+      -0.6,
+      -9.4
+    ]
+  },
+  {
+    "name": "Yoga lawn + pergola",
+    "pos": [
+      11.1,
+      -0.6,
+      -11.6
+    ]
+  },
+  {
+    "name": "Event lawn S",
+    "pos": [
+      7.65,
+      -0.6,
+      -52.6
+    ]
+  },
+  {
+    "name": "Event lawn N",
+    "pos": [
+      49.175,
+      -0.6,
+      -52.6
+    ]
+  },
+  {
+    "name": "Entrance E2",
+    "pos": [
+      6.0,
+      0.0,
+      -60.0
+    ]
+  },
+  {
+    "name": "Entrance E3",
+    "pos": [
+      56.95,
+      0.0,
+      -56.975
+    ]
+  },
+  {
+    "name": "Toilets / service",
+    "pos": [
+      12.2,
+      -0.45,
+      -53.8
+    ]
+  },
+  {
+    "name": "Changing rooms W",
+    "pos": [
+      6.6,
+      -0.45,
+      -33.3
+    ]
+  },
+  {
+    "name": "Changing rooms E",
+    "pos": [
+      45.8,
+      -0.45,
+      -31.8
+    ]
+  },
+  {
+    "name": "Guard room",
+    "pos": [
+      56.05,
+      -0.45,
+      -49.5
+    ]
+  }
+]
